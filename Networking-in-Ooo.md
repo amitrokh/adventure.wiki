@@ -50,7 +50,7 @@ Note, that in the proper configuration, all *ROS_HOSTNAME* variables are set to 
 ```
 roslaunch turtlebot_bringup minimal.launch --screen
 ```
-Now **without** opening an ssh connection **(on your laptop!)** run:
+Turtlebot should beep. If it does not, check out [this](http://wiki.ros.org/turtlebot_bringup/Tutorials/indigo/TurtleBot%20Bringup) tutorial. Now **without** opening an ssh connection **(on your laptop!)** run:
 ```
 roslaunch turtlebot_teleop keyboard_teleop.launch
 ```
