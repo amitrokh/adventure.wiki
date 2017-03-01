@@ -43,7 +43,7 @@ After that, you will not be able to run *roscore* on your laptop, as *roscore* w
 export ROS_HOSTNAME=finn
 export ROS_MASTER_URI=http://finn:11311
 ```
-That means that the *roscore* will be running on *finn* (change that for other turtlebots)
+That means that the *roscore* will be running on *finn* (change that for other turtlebots).
 Note, that in the proper configuration, all *ROS_HOSTNAME* variables are set to the actual host name, while all *ROS_MASTER_URI* variables are the same and point to the ROS master (in our case it is turtlebot).
 
 6) Teleoperate your turtlebot. Ssh to the turtlebot, then run the driver:
@@ -54,4 +54,4 @@ Turtlebot should beep. If it does not, check out [this](http://wiki.ros.org/turt
 ```
 roslaunch turtlebot_teleop keyboard_teleop.launch
 ```
-You should be able to control your turtlebot from your keyboard. At this point, you can kill the teleop node and run your code!
+You should be able to control your turtlebot from your keyboard. At this point, you can kill the teleop node and run your actual code!
