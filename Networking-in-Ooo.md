@@ -50,9 +50,8 @@ Note, that in the proper configuration, all *ROS_HOSTNAME* variables are set to 
 ```
 roslaunch turtlebot_bringup minimal.launch --screen
 ```
-Open another ssh connection, and run:
+Now **without** opening an ssh connection **(on your laptop!)** run:
 ```
 roslaunch turtlebot_teleop keyboard_teleop.launch
 ```
-You should be able to control your turtlebot from your keyboard
-
+You should be able to control your turtlebot from your keyboard. At this point, you can kill the teleop node and run your code!
