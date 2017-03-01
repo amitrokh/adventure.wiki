@@ -1,4 +1,3 @@
-## Turtlebot hardware:
 - Turtlebot - Finn ([HP 210 G1](http://h20564.www2.hp.com/hpsc/doc/public/display?docId=emr_na-c04206029) Netbook)
   - eth0 (ethernet port) MAC: 48:0f:cf:d9:8d:10
   - wlan0 (wi-fi interface) MAC: 80:19:34:7b:01:fb
