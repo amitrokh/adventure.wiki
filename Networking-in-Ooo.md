@@ -55,3 +55,8 @@ Turtlebot should beep. If it does not, check out [this](http://wiki.ros.org/turt
 roslaunch turtlebot_teleop keyboard_teleop.launch
 ```
 You should be able to control your turtlebot from your keyboard. At this point, you can kill the teleop node and run your actual code!
+
+7) If you can not control the turtlebot from your laptop, but it works through ssh then your laptop does not know its own ip address. Edit *your* .bashrc and try this ugly workaround (replace your previous ROS_HOSTNAME):
+```
+export ROS_HOSTNAME=$(ifconfig | grep -Po '(?<=inet addr:)10[.0-9]+' )
+``
